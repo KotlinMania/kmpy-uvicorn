@@ -87,8 +87,8 @@ done < "$scratch/layout"
 (("${#selected_outputs[@]}" > 0))
 "$cli" translate-batch \
     --package-prefix io.github.kotlinmania.uvicorn \
-    --source-root "$source_root"
-    --external-root "click:io.github.kotlinmania.click=$root/../kmpy-click/tmp/click-8.5.1/src/click"
+    --source-root "$source_root" \
+    --external-root "click:io.github.kotlinmania.click=$root/../kmpy-click/tmp/click-8.5.1/src/click" \
     --external-root "h11:io.github.kotlinmania.h11=$root/../kmpy-h11/tmp/h11-0.16.0/h11" \
     --output-root "$scratch" \
     --provenance-prefix "$provenance_prefix" \
